@@ -1,0 +1,79 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and local configuration
+.env
+.env.*
+!.env.example
+
+# Test, type-checking, and coverage output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Data files and datasets
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.json
+*.jsonl
+*.ndjson
+*.xml
+*.yaml
+*.yml
+*.xlsx
+*.xls
+*.ods
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.txt
+*.rtf
+*.sqlite
+*.sqlite3
+*.db
+
+# Media and archives
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.tiff
+*.bmp
+*.mp3
+*.wav
+*.mp4
+*.mov
+*.avi
+*.zip
+*.tar
+*.gz
+*.7z
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
